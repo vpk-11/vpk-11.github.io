@@ -20,10 +20,10 @@
     "degree": "Bachelor of Technology in Computer Science & Engineering",
     "institution": "National Institute of Technology, Tiruchirappalli",
     "duration": "Dec 2020 - May 2024",
-    "gpa": "8.41 / 10.0",
+    "gpa": "8.41 / 10.0 (First Class)",
     "location": "Tiruchirappalli, TN, India",
     "coursework": [
-      "Data Structures & Algorithms", "Database Management Systems", "Computer Networks & Security", "Operating Systems", "Artificial Intelligence", "Machine Learning", "Deep Learning", "NLP", "Cryptography"
+      "Data Structures & Algorithms", "Database Management Systems", "Computer Networks & Security", "Operating Systems", "Artificial Intelligence", "Machine Learning", "Deep Learning", "NLP", "Cryptography", "Probability & Operations Research", "Discrete Structures", "Compiler Design", "Computer Architecture", "Cloud Computing"
     ]
   }
 ]
